@@ -19,7 +19,7 @@ export const siteConfig = {
     x: null as string | null,
   },
   serviceArea:
-    "Serving businesses across Pakistan — including Lahore, Islamabad, Karachi, Rawalpindi, Faisalabad, Gujranwala, Gujrat and Peshawar — plus international clients remotely.",
+    "Based in Gujrat, Punjab. Working with businesses across Pakistan and international clients remotely.",
   keywords: [
     "n8n automation Pakistan",
     "n8n automation services Pakistan",
